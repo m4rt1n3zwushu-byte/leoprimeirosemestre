@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main(){
+int nota1, nota2;
+int media;
+  printf("*** Programa de calculo de Media***\n");
+
+  printf("digite a sua primeira nota: ");
+  scanf("%d", &nota1);
+
+  printf("digite a sua segunda nota: \n");
+  scanf("%d", &nota2);
+
+  media= (nota1 + nota2)/2;
+  printf("a média é: %d", media);
+
+  returno 0;
+}
